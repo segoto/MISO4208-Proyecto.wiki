@@ -30,4 +30,4 @@ Encargado de administrar los resultados de las pruebas.
 Base de datos donde se almacenan los resultados de las pruebas.
 
 ### Worker
-Se encuentran los entornos de ejecución para cada técnica de prueba. Si se desea hacer una prueba E2E se usará el entorno dentro de Cypress. Por el otro lado, si se desea hacer una prueba Headless se usará el entorno dentro de Puppeteer.
+Se encuentran los entornos de ejecución para cada técnica de prueba. Si se desea hacer una prueba E2E se usará el entorno dentro del worker de E2E. Por el otro lado, si se desea hacer una prueba Headless se usará el entorno dentro del worker Headless.
