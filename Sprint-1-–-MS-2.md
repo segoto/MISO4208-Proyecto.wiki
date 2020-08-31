@@ -2,6 +2,8 @@
 [Diagrama casos de uso](https://drive.google.com/file/d/1AheMBK8S8jmet9HMyN8G7aagNvN8xBpn/view?usp=sharing)
 
 [Modelo de dominio](https://drive.google.com/file/d/1IKgGRTDyR3as2qEbD2iA3SY_vw7N4qFz/view?usp=sharing)
+![](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/dominio.png)
+
 
 ## Web
 Diagrama de contexto
