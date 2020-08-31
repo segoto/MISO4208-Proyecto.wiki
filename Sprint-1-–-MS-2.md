@@ -52,3 +52,5 @@ Se encuentran los entornos de ejecución para cada técnica de prueba. Si se des
 * Eliminar categorías de gastos
 * Eliminar entidades de pago y quienes pagan
 * Eliminar cuentas
+* Exportar CSV
+* Importar CSV
