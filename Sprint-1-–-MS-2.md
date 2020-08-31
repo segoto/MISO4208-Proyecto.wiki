@@ -42,7 +42,7 @@ Se encuentran los entornos de ejecución para cada técnica de prueba. Si se des
 
 # My Expenses
 [Diagrama de dominio](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418) <br>
-[Diagrama de contexto](https://app.lucidchart.com/invitations/accept/a5fa3694-4d4a-47aa-a71a-7b77df387516)<br>
+[Diagrama de contexto](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418)<br>
 [Diagrama de GUI]
 ## Funcionalidades
 * Crear una cuenta donde se maneja información financiera.
