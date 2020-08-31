@@ -5,9 +5,8 @@
 
 ## Web
 
-![Diagrama de contexto](/images/dominio.png)
+![](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/contexto.png)
 
-![Diagrama de GUI](https://drive.google.com/file/d/1OiAJjySkfWwk0GYIcH4sEidKY6WXWjAl/view?usp=sharing)
 ## Móvil
 [Diagrama de contexto](https://drive.google.com/file/d/1atEblELdX9BK-PWjMUV5E6Rn69SrG4lm/view?usp=sharing)
 
