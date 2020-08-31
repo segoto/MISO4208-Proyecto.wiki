@@ -5,7 +5,7 @@
 
 ## Web
 
-![Diagrama de contexto](/images/Blank Diagram.png)
+![Diagrama de contexto](/images/dominio.png)
 
 ![Diagrama de GUI](https://drive.google.com/file/d/1OiAJjySkfWwk0GYIcH4sEidKY6WXWjAl/view?usp=sharing)
 ## Móvil
