@@ -4,8 +4,10 @@
 [Modelo de dominio](https://drive.google.com/file/d/1IKgGRTDyR3as2qEbD2iA3SY_vw7N4qFz/view?usp=sharing)
 
 ## Web
-
+Diagrama de contexto
 ![](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/contexto.png)
+Diagrama de Gui
+![](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/gui.png)
 
 ## Móvil
 [Diagrama de contexto](https://drive.google.com/file/d/1atEblELdX9BK-PWjMUV5E6Rn69SrG4lm/view?usp=sharing)
