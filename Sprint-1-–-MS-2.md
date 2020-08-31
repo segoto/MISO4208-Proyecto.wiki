@@ -3,6 +3,11 @@
 
 [Modelo de dominio](https://drive.google.com/file/d/1IKgGRTDyR3as2qEbD2iA3SY_vw7N4qFz/view?usp=sharing)
 
+## Web
+
+![Diagrama de contexto](/images/Blank Diagram.png)
+
+![Diagrama de GUI](https://drive.google.com/file/d/1OiAJjySkfWwk0GYIcH4sEidKY6WXWjAl/view?usp=sharing)
 ## Móvil
 [Diagrama de contexto](https://drive.google.com/file/d/1atEblELdX9BK-PWjMUV5E6Rn69SrG4lm/view?usp=sharing)
 
