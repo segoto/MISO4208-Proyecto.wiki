@@ -14,9 +14,9 @@ Funcionalidades
 5.	Descargar los resultados de las pruebas.
 6.	Visualizar comparación de tiempos de ejecución entre pruebas Headless y E2E
 
-![Componentes](https://ibb.co/YfYHLWp)
+[Componentes](https://drive.google.com/file/d/17N4UX7lxapMphJNHhTPPM96x8Ysvm1iU/view?usp=sharing)
 
-![Despliegue](https://ibb.co/BNYvqtr)
+[Despliegue](https://drive.google.com/file/d/1pz2XPhdwLgMLwW4qMe2gpNOWUA89KGyL/view?usp=sharing)
 
 ### GUI
 Es la presentación gráfica de la aplicación con la cual el usuario puede interactuar y probar las funcionalidades escritas anteriormente.
