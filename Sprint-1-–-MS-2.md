@@ -1,4 +1,8 @@
 # Habítica
+[Diagrama casos de uso](https://drive.google.com/file/d/1AheMBK8S8jmet9HMyN8G7aagNvN8xBpn/view?usp=sharing)
+
+[Modelo de dominio](https://drive.google.com/file/d/1IKgGRTDyR3as2qEbD2iA3SY_vw7N4qFz/view?usp=sharing)
+
 ## Móvil
 [Diagrama de contexto](https://drive.google.com/file/d/1atEblELdX9BK-PWjMUV5E6Rn69SrG4lm/view?usp=sharing)
 
