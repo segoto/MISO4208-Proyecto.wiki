@@ -16,7 +16,7 @@ Diagrama de Gui
 
 [Diagrama de GUI](https://drive.google.com/file/d/1OiAJjySkfWwk0GYIcH4sEidKY6WXWjAl/view?usp=sharing)
 
-## Diagrama de Componentes y Despliegue: [Link](https://app.lucidchart.com/invitations/accept/a5fa3694-4d4a-47aa-a71a-7b77df387516)
+## Arquitectura
 
 Funcionalidades
 1.	Ejecutar pruebas Headless 
@@ -26,9 +26,11 @@ Funcionalidades
 5.	Descargar los resultados de las pruebas.
 6.	Visualizar comparación de tiempos de ejecución entre pruebas Headless y E2E
 
-[Componentes](https://drive.google.com/file/d/17N4UX7lxapMphJNHhTPPM96x8Ysvm1iU/view?usp=sharing)
+### Diagrama de Componentes
+![Componentes](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/componentes.png)
 
-[Despliegue](https://drive.google.com/file/d/1pz2XPhdwLgMLwW4qMe2gpNOWUA89KGyL/view?usp=sharing)
+### Diagrama de Despliegue
+![Despliegue](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/despliegue.png)
 
 ### GUI
 Es la presentación gráfica de la aplicación con la cual el usuario puede interactuar y probar las funcionalidades escritas anteriormente.
