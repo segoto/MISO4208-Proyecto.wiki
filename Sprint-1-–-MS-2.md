@@ -53,8 +53,10 @@ Base de datos donde se almacenan los resultados de las pruebas.
 Se encuentran los entornos de ejecución para cada técnica de prueba. Si se desea hacer una prueba E2E se usará el entorno dentro del worker de E2E. Por el otro lado, si se desea hacer una prueba Headless se usará el entorno dentro del worker Headless.
 
 # My Expenses
-[Diagrama de dominio](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/diagramaDominio%20-%20DiagramaDominio.png) <br>
-[Diagrama de contexto](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint%201%20-%20contexto.png)<br>
+[Diagrama de dominio](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418) <br>
+![Diagrama de dominio](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/diagramaDominio%20-%20DiagramaDominio.png) <br>
+[Diagrama de contexto](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418)<br>
+![Diagrama de contexto](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint%201%20-%20contexto.png)<br>
 [Diagrama de GUI]
 ## Funcionalidades
 * Crear una cuenta donde se maneja información financiera.
