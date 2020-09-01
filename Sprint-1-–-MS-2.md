@@ -57,7 +57,8 @@ Se encuentran los entornos de ejecución para cada técnica de prueba. Si se des
 ![Diagrama de dominio](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/diagramaDominio%20-%20DiagramaDominio.png) <br>
 [Diagrama de contexto](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418)<br>
 ![Diagrama de contexto](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint%201%20-%20contexto.png)<br>
-[Diagrama de GUI]
+Diagrama de GUI
+![Diagrama de GUI](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/GUI.jpeg)
 ## Funcionalidades
 * Crear una cuenta donde se maneja información financiera.
 * Añadir ingresos y egresos sobre una cuenta creada.
