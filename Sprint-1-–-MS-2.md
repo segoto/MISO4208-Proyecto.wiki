@@ -1,5 +1,6 @@
 # Habítica
 [Diagrama casos de uso](https://drive.google.com/file/d/1AheMBK8S8jmet9HMyN8G7aagNvN8xBpn/view?usp=sharing)
+![Diagrama casos de uso](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Casos%20de%20Uso%20Habitica.png)
 
 [Modelo de dominio](https://drive.google.com/file/d/1IKgGRTDyR3as2qEbD2iA3SY_vw7N4qFz/view?usp=sharing)
 ![](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/dominio.png)
@@ -13,7 +14,7 @@ Diagrama de Gui
 
 ## Móvil
 [Diagrama de contexto](https://drive.google.com/file/d/1atEblELdX9BK-PWjMUV5E6Rn69SrG4lm/view?usp=sharing)
-![Diagrama de contexto](https://drive.google.com/file/d/1uQ7iafbFygsfjxdF8nhCPt1EaITrmWQP/view?usp=sharing)
+![Diagrama de contexto](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Diagrama%20de%20Contexto%20Habitica.png)
 
 [Diagrama de GUI](https://drive.google.com/file/d/1OiAJjySkfWwk0GYIcH4sEidKY6WXWjAl/view?usp=sharing)
 
@@ -52,8 +53,8 @@ Base de datos donde se almacenan los resultados de las pruebas.
 Se encuentran los entornos de ejecución para cada técnica de prueba. Si se desea hacer una prueba E2E se usará el entorno dentro del worker de E2E. Por el otro lado, si se desea hacer una prueba Headless se usará el entorno dentro del worker Headless.
 
 # My Expenses
-[Diagrama de dominio](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418) <br>
-[Diagrama de contexto](https://app.lucidchart.com/invitations/accept/a64f311b-bbfd-485e-8625-a33b7ccea418)<br>
+[Diagrama de dominio](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/diagramaDominio%20-%20DiagramaDominio.png) <br>
+[Diagrama de contexto](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint%201%20-%20contexto.png)<br>
 [Diagrama de GUI]
 ## Funcionalidades
 * Crear una cuenta donde se maneja información financiera.
