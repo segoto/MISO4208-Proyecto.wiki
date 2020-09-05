@@ -145,6 +145,16 @@ Para las pruebas se cuenta con el dispositivo de las siguientes características
 ![Editar avatar](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/avatar.PNG)
 
 ## Arquitectura
+
+Funcionalidades
+1. Ejecutar pruebas Headless 
+2. Ejecutar pruebas E2E 
+3. Cargar Script de pruebas
+4. Configurar la cantidad de repeticiones de las pruebas.
+5. Visualizar resultados de las pruebas.
+6. Descargar los resultados de las pruebas.
+7. Visualizar comparación de tiempos de ejecución entre pruebas.
+
 **Diagrama de Clases**
 ![clases](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint1_dominio.png)
 
