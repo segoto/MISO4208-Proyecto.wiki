@@ -143,3 +143,10 @@ Para las pruebas se cuenta con el dispositivo de las siguientes características
 
 **Editar avatar**
 ![Editar avatar](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/avatar.PNG)
+
+## Arquitectura
+**Diagrama de Clases**
+![clases](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint1_dominio.png)
+
+**Diagrama de Componentes y Despliegue**
+![componentes](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint1_componentes.png)
