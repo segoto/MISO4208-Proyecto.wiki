@@ -100,3 +100,46 @@ Para las pruebas se cuenta con el dispositivo de las siguientes características
 11. Personalización de avatar<br>
 ![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/11Habitaca.png)<br>
 
+# Habitica (Móvil)
+## Estrategia de pruebas:
+### Presupuesto de pruebas
+* **Recurso Humano:** 1 tester.
+* **Tiempo:** Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
+
+ - Ambiente de desarrollo, clonación del repositorio y funcionamiento local: 2 horas
+ - Selección de características a probar: 2 horas
+ - Pruebas E2E funcionalidades de creación de tasks y cuentas: 4 horas
+ - Pruebas E2E de interacción con otros jugadores y varias cuentas a la vez: 10 horas
+ - Pruebas de funcionalidad de chat: 3 horas
+ - Pruebas unitarias y de código: 12 horas
+
+### Infraestructura disponible
+Para las pruebas se cuenta con el dispositivo de las siguientes características:
+* Celular: iPhone 7 32GB
+* Operating System: iOS 14.0 Beta 7
+* System Manufacturer: Apple
+
+## Funcionalidades por probar:
+**Registrarse en la aplicación**
+![Registro](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/register.PNG)
+
+
+**Logearse en la aplicación**
+![Login](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/login.PNG)
+
+
+**Agregar un nuevo reward**
+![Agregar reward](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/addReward.PNG)
+
+
+**Agregar un nuevo habit/task/To do**
+![Agregar habit/task/todo](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/addHabit.PNG)
+
+
+
+**Filtrar habits/tasks/To dos**
+![Filtrar](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/filter.PNG)
+
+
+**Editar avatar**
+![Editar avatar](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Habitica%20Movil/avatar.PNG)
