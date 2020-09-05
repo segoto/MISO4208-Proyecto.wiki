@@ -15,5 +15,4 @@ MyExpenses es una aplicación móvil que permite tener un registro acerca de los
 * Eliminar entidades de pago y quienes pagan
 * Eliminar cuentas
 * Exportar CSV
-* Importar CSV
 
