@@ -28,11 +28,13 @@ Funcionalidades
 5.	Descargar los resultados de las pruebas.
 6.	Visualizar comparación de tiempos de ejecución entre pruebas Headless y E2E
 
-### Diagrama de Componentes
-![Componentes](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/componentes.png)
 
-### Diagrama de Despliegue
-![Despliegue](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/despliegue.png)
+### Diagrama de Dominio
+![Despliegue](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/Sprint1_dominio.png)
+
+### Diagrama de Componentes y Despliegue
+![Componentes](https://raw.githubusercontent.com/segoto/MISO4208-Proyecto/master/images/Sprint1_componentes.png)
+
 
 ### GUI
 Es la presentación gráfica de la aplicación con la cual el usuario puede interactuar y probar las funcionalidades escritas anteriormente.
