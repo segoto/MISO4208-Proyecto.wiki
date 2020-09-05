@@ -18,5 +18,5 @@ Dany y Andrés realizaron el modelo de casos de uso una vez ya habían usado el 
 * **Agosto 29 - 2020** <br>
 Dany creo el modelo de contexto el cuál no presento mayor complejidad ya que es una aplicación que no tiene la necesidad de interactuar con sistemas externos a excepción de unos pocos como lo es el sistema de pagos con Amazon.
 
-* Se realizó la primera versión de la arquitectura de la aplicación con el objetivo de realizar una aplicación que fuera sencilla y practica para la posterior implementación de la misma. Por otro lado, se encontraron dificultades a la hora de idear que funcionalidades debería requerir una aplicación de este estilo. Además, al no tener un objetivo claro de cuantos usuarios debería soportar se hizo una solución que es poco flexible.
+* Se realizó la primera versión de la arquitectura de la aplicación con el objetivo de realizar una aplicación que fuera sencilla y practica para la posterior implementación de la misma. Por otro lado, se encontraron dificultades a la hora de idear que funcionalidades debería requerir una aplicación de este estilo debido al desconocimiento del alcance que esta deba tener. Además, al no tener un objetivo claro de cuantos usuarios debería soportar se hizo una solución que es poco o nada flexible.
 
