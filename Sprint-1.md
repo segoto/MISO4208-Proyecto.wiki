@@ -36,3 +36,49 @@ Pantalla crear transacción:
 ![Creación Transacción](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/CrearTransaccion.jpeg)<br>
 Pantalla exportar CSV:
 ![Exportar transacción](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/ExportarTransaccion.jpeg)<br>
+
+# Habitaca (Web)
+## Descripción de la aplicación Habitaca
+Habitaca es una aplicación que te motiva a alcanzar tus metas a través de un juego RPG, su objetivo es hacer la vida como un juego y ayuda a sus usuarios a desarrollar hábitos a través de recompensas y penalidades dentro del juego. Además tiene una fuerte comunidad que ayuda a otros usuarios a inspirarse para llegar a sus metas y convertirse encerronas saludables, trabajadoras y felices.
+
+**Página web:** https://habitica.com/static/home
+
+**Repositorio Github:** https://github.com/HabitRPG/habitica
+
+## Estrategia de pruebas:
+### Presupuesto de pruebas
+* **Recurso Humano:** 1 tester.
+* **Tiempo:** Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
+
+ - Ambiente de desarrollo, clonación del repositorio y funcionamiento local: 2 horas
+ - Selección de características a probar: 2 horas
+ - Pruebas E2E funcionalidades de creación de tasks y cuentas: 4 horas
+ - Pruebas E2E de interacción con otros jugadores y varias cuentas a la vez: 10 horas
+ - Pruebas de funcionalidad de chat: 5 horas
+ - Pruebas unitarias y de código: 12 horas
+
+### Infraestructura disponible
+Para las pruebas se cuenta con el dispositivo de las siguientes características:
+* Computer: MacBook Pro (13-inch, 2019, Two Thunderbolt 3 ports)
+* Operating System: macOS Mojave version 10.14.5
+* Language: English
+* System Manufacturer: Apple
+* Processor: 1.4 GHz Intel Core i5
+* Memory: 8 GB 2133 MHz LPDDR3
+* Graphics: Intel Iris Plus Graphics 645 1536 MB
+
+### Posibles herramientas a usar
+* Cypress
+* Puppeteer
+### Funcionalidades a probar
+1. Creación de cuenta nueva y login
+2. Creación de cada una de las posibles tasks
+3. Interacción con popups
+4. Completar actividades
+5. Equipar herramientas
+6. Comprar items en la tienda
+7. Chatear con la comunidad
+8. Creación de party, invitación de otro usuario y que este la acepte
+9. Unirse a un guild
+10. Unirse a un challenge y completar actividades
+11. Personalización de avatar.
