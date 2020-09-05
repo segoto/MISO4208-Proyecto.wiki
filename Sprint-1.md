@@ -72,13 +72,31 @@ Para las pruebas se cuenta con el dispositivo de las siguientes características
 * Puppeteer
 ### Funcionalidades a probar
 1. Creación de cuenta nueva y login
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/1Habitaca)<br>
 2. Creación de cada una de las posibles tasks
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/2Habitaca)<br>
 3. Interacción con popups
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/3Habitaca)<br>
 4. Completar actividades
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/4Habitaca)<br>
 5. Equipar herramientas
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/5Habitaca)<br>
+
 6. Comprar items en la tienda
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/6Habitaca)<br>
+
 7. Chatear con la comunidad
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/7Habitaca)<br>
+
 8. Creación de party, invitación de otro usuario y que este la acepte
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/8Habitaca)<br>
+
 9. Unirse a un guild
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/9Habitaca)<br>
+
 10. Unirse a un challenge y completar actividades
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/10Habitaca)<br>
+
 11. Personalización de avatar.
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/11Habitaca)<br>
+
