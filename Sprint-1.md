@@ -15,4 +15,24 @@ MyExpenses es una aplicación móvil que permite tener un registro acerca de los
 * Eliminar entidades de pago y quienes pagan
 * Eliminar cuentas
 * Exportar CSV
-
+#### Muestra de la aplicación y funcionalidades (exploraciones):
+Pantalla recien instalada la aplicación:<br>
+![Inicial](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/InicialMyExpenses.jpeg)<br>
+Pantalla creación de cuenta:<br>
+![creacion cuenta](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/CreacionCuenta.jpeg)<br>
+Pantalla eliminar cuenta:<br>
+![Eliminar cuenta](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/EliminarCuenta.jpeg)<br>
+Pantalla de creación de categoria:<br>
+![Creación Categoria](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/MenuCategorias.jpeg)<br>
+Pantalla de eliminar categoría: <br>
+![Eliminar Categoria](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/EliminarCategoria.jpeg)<br>
+Pantalla de eliminada categoría: <br>
+![Eliminada Categoria](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/CategoriaEliminada.jpeg)<br>
+Pantalla creación entidad:<br>
+![Creación entidad](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/CreacionDeInstituciones.jpeg)<br>
+Pantalla eliminar entidad:
+![Eliminar Institucion](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/EliminarInstitucion.jpeg)<br>
+Pantalla crear transacción:
+![Creación Transacción](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/CrearTransaccion.jpeg)<br>
+Pantalla exportar CSV:
+![Exportar transacción](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/ExportarTransaccion.jpeg)<br>
