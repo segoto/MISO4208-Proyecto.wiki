@@ -71,32 +71,32 @@ Para las pruebas se cuenta con el dispositivo de las siguientes características
 * Cypress
 * Puppeteer
 ### Funcionalidades a probar
-1. Creación de cuenta nueva y login
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/1Habitaca)<br>
-2. Creación de cada una de las posibles tasks
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/2Habitaca)<br>
-3. Interacción con popups
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/3Habitaca)<br>
-4. Completar actividades
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/4Habitaca)<br>
-5. Equipar herramientas
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/5Habitaca)<br>
+1. Creación de cuenta nueva y login<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/1Habitaca.png)
+2. Creación de cada una de las posibles tasks<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/2Habitaca.png)<br>
+3. Interacción con popups<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/3Habitaca.png)<br>
+4. Completar actividades<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/4Habitaca.png)<br>
+5. Equipar herramientas<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/5Habitaca.png)<br>
 
-6. Comprar items en la tienda
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/6Habitaca)<br>
+6. Comprar items en la tienda<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/6Habitaca.png)<br>
 
-7. Chatear con la comunidad
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/7Habitaca)<br>
+7. Chatear con la comunidad<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/7Habitaca.png)<br>
 
-8. Creación de party, invitación de otro usuario y que este la acepte
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/8Habitaca)<br>
+8. Creación de party, invitación de otro usuario y que este la acepte<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/8Habitaca.png)<br>
 
-9. Unirse a un guild
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/9Habitaca)<br>
+9. Unirse a un guild<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/9Habitaca.png)<br>
 
-10. Unirse a un challenge y completar actividades
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/10Habitaca)<br>
+10. Unirse a un challenge y completar actividades<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/10Habitaca.png)<br>
 
-11. Personalización de avatar.
-![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/11Habitaca)<br>
+11. Personalización de avatar<br>
+![](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/11Habitaca.png)<br>
 
