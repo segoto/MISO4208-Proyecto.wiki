@@ -20,3 +20,6 @@ Dany creo el modelo de contexto el cuál no presento mayor complejidad ya que es
 
 * Se realizó la primera versión de la arquitectura de la aplicación con el objetivo de realizar una aplicación que fuera sencilla y practica para la posterior implementación de la misma. Por otro lado, se encontraron dificultades a la hora de idear que funcionalidades debería requerir una aplicación de este estilo debido al desconocimiento del alcance que esta deba tener. Además, al no tener un objetivo claro de cuantos usuarios debería soportar se hizo una solución que es poco o nada flexible.
 
+* **Septiembre 14 - 2020** <br>
+Se creó la primera suite de pruebas para la aplicación web Habitica. Para esto, se creó un API al cual se llama una ruta URL en específico, esto inicia la ejecución de las tareas y, finalmente, retorna un JSON con el resultado. Por el momento, las pruebas se corren con Postman y no tienen ninguna interfaz gráfica, por lo que el resultado retornado son los datos crudos. En siguientes entregas, procesaremos estos datos para mostrarlos de una forma más amigable.
+
