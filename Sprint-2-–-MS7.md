@@ -15,7 +15,20 @@ Para esta entrega, dividimos a los integrantes para que cada uno tuviese un rol 
 * RT en Habitica Web y móvil, y MyExpenses
 
 # Diseño Herramienta
+
+**Diagrama de Componentes**
+![componentes](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint2_componentes.png)
+
+**Diagrama de Despliegue**
+![componentes](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint2_despliegue.png)
+
 # Funcionalidades Herramienta
+
+1. Ejecutar pruebas Random Habitica Móvil
+2. Ejecutar pruebas E2E y Random Habitica Web 
+3. Configurar la cantidad de repeticiones de las pruebas.
+4. Visualizar resultados.
+
 # Demos
 
 # Defectos Encontrados
