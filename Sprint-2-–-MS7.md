@@ -7,11 +7,11 @@ Para esta entrega, dividimos a los integrantes para que cada uno tuviese un rol 
 
 ## Pruebas Implementadas
 * Registro a Habitica Web (BDT)
-> * Pruebas positivas: campos completos y correctos
-> * Pruebas negativas: campos incompletos y datos erróneos
+ * Pruebas positivas: campos completos y correctos
+ * Pruebas negativas: campos incompletos y datos erróneos
 * Ingreso a Habitica Web (BDT)
-> * Pruebas positivas: campos completos y correctos
-> * Pruebas negativas: campos incompletos y datos erróneos
+ * Pruebas positivas: campos completos y correctos
+ * Pruebas negativas: campos incompletos y datos erróneos
 * RT en Habitica Web y móvil, y MyExpenses
 
 # Diseño Herramienta
