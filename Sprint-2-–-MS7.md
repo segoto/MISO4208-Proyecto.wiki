@@ -21,6 +21,10 @@ Para esta entrega, dividimos a los integrantes para que cada uno tuviese un rol 
 
 **Diagrama de Despliegue**
 ![componentes](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint2_despliegue.png)
+## Frontend
+El diseño en front de la herramienta fue desarrollado con React y corre en el puerto 8000. Este consta de 3 tarjetas que permiten dar clic a cada una de las pruebas ya implementadas en back para cada una de las aplicaciones. Por otro lado, cuando se realizan las pruebas web se podrá observar posteriormente el json obtenido de la ejecución de cada una de las pruebas realizadas (este tipo de renderización se mantendrá de forma temporal pues se debe tomar la decisión acerca de cual es la información más relevante que se le enseñará al usuario por cada tipo de prueba). La aplicación realiza las peticiones a backend donde se encuentra el desarrollo de cada una de las pruebas y recibe el json que se muestra como resultado de cada uno de los test.
+## Backend
+El back de la herramienta está desarrollada con express y corre en el puerto 3000. En el back se puede encontrar en el archivo index.js dentro de la carpeta Routes, cada una de las rutas que ejecutan cada una de las pruebas para cada una de las aplicaciones. En particular, el random testing se ejecuta por medio de un comando que se ejecuta sobre la terminal para poder abrir el emulador del celular y realizar los random testing para cada una de las aplicaciones (es importante resaltar que se debe perfeccionar el comando para poder hacer una espera pues no siempre se ejecutan los test por el tiempo de carga del emulador). 
 
 # Funcionalidades Herramienta
 
@@ -30,6 +34,8 @@ Para esta entrega, dividimos a los integrantes para que cada uno tuviese un rol 
 4. Visualizar resultados.
 
 # Demos
+## Demo de funcionamiento de Random Testing en MyExpenses
+El comportamiento ejecutado por el random testing efectuado en MyExpenses con la semilla 1601485471020, lo podrá encontrar en el video que se encuentra al darle clic al siguiente [enlace](https://youtu.be/CdMR5mvIGL0). Por otro lado, es importante resaltar que se buscará mejorar este acercamiento limitando las pruebas únicamente al uso de la aplicación a la hora de ejecutar el comando (aspecto no tenido en cuenta para este sprint).
 
 # Defectos Encontrados
 ## Habitica Web BDT
