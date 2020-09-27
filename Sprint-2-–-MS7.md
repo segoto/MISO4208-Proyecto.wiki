@@ -16,3 +16,6 @@ Cuando hicimos la prueba para registrarse en la página, dejando todos los campo
 
 Así mismo, nos dimos cuenta que en la página de inicio (donde existe otro formulario para registrarse), sí se muestra de la forma esperada.<br>
 ![Behavior on Home Page](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint%202/HomePage.png)
+
+**Así fue como dio el test de registro con todos los campos vacíos:**<br>
+![Tests](https://github.com/segoto/MISO4208-Proyecto/blob/master/images/Sprint%202/Tests.png)
