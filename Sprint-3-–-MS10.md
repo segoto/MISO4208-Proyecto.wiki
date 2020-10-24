@@ -44,6 +44,9 @@ Se realiza el desarrollo de las pruebas VRT. Esta actualización se puede encont
 * Definir la información relevante para quien realiza las pruebas y de esta forma diseñar una interfaz que muestre la información para que sea fácil de entender.
 * Mejorar el random testing de las aplicaciones móviles evitando que el monkey pueda ejecutar acciones como salirse de la aplicación, entre otros aspectos no tan relevantes.
 
+## FakerJS para login en BDT
+En este sprint, hicimos uso de la herramienta FakerJS para la generación de datos aleatorios en el login. Para esto, creamos 10 entradas. Seguimos discutiendo si deberíamos incluir datos generados en el registro, dado que no sabemos si sería apropiado crear múltiples registros (ya que el servidor no tiene un ambiente para QA, entonces todos los que se crean exitosamente, se guardan).
+En el archivo [login.feature](https://github.com/segoto/MISO4208-Proyecto/blob/master/backend/features/login/login.feature) pueden ver los casos que se generaron aleatoriamente (que producen error).
 
 ## Aspectos a mejorar:
 * El grupo debe tener una comunicación más efectiva para así poder asignar las tareas de forma más efectiva.
